@@ -1,4 +1,4 @@
-# AI-Fluencey-Coach
+# AI-Fluency-Coach
 
 This skill helps people get better at working with AI, not just get a better answer once. The goal is that the person leaves each interaction a slightly more capable, more skeptical, more deliberate AI user.
 
